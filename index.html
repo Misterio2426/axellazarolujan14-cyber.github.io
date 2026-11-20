@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínica SaludPlus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Clínica SaludPlus</h1>
+    <p>Atención médica de calidad para toda la familia</p>
+    <nav>
+      <a href="#servicios">Servicios</a>
+      <a href="#horarios">Horarios</a>
+      <a href="#citas">Reservar cita</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="servicios">
+      <h2>Nuestros Servicios</h2>
+      <ul>
+        <li>Consulta general</li>
+        <li>Odontología</li>
+        <li>Laboratorio clínico</li>
+        <li>Ecografías</li>
+      </ul>
+    </section>
+
+    <section id="horarios">
+      <h2>Horarios de atención</h2>
+      <p>Lunes a sábado: 8:00 am - 8:00 pm</p>
+      <p>Domingos: 9:00 am - 1:00 pm</p>
+    </section>
+
+    <section id="citas">
+      <h2>Reservar una cita</h2>
+      <form id="formCita">
+        <input type="text" id="nombre" placeholder="Nombre completo" required>
+        <input type="tel" id="telefono" placeholder="Teléfono" required>
+        <input type="date" id="fecha" required>
+        <select id="especialidad" required>
+          <option value="">Seleccione especialidad</option>
+          <option>Consulta general</option>
+          <option>Odontología</option>
+          <option>Laboratorio</option>
+          <option>Ecografía</option>
+        </select>
+        <button type="submit">Reservar cita</button>
+      </form>
+      <p id="mensajeCita"></p>
+    </section>
+
+    <section id="contacto">
+      <h2>Contacto</h2>
+      <p>📞 (01) 555-1234</p>
+      <p>📍 Av. Salud 123, Lima</p>
+      <p>✉️ contacto@saludplus.com</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Clínica SaludPlus - Todos los derechos reservados</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
